@@ -1,6 +1,7 @@
 import React, { use } from 'react';
 import { Link, NavLink } from 'react-router';
 import { AuthContext } from '../../Context/AuthContext';
+import logo from '../../assets/Toy.png';
 
 const Navbar = () => {
 
@@ -44,7 +45,7 @@ const Navbar = () => {
                         {links}
                     </ul>
                 </div>
-                <a className="md:ml-4"><img className='h-10 w-32 object-cover' src="../../../src/assets/Toy.png" alt="" /></a>
+                <a className="md:ml-4"><img className='h-10 w-32 object-cover' src={logo} alt="" /></a>
             </div>
             <div className="navbar-center hidden lg:flex">
                 <ul className="menu menu-horizontal px-1">
