@@ -8,7 +8,7 @@ import { getAuth } from "firebase/auth";
 
 // Your web app's Firebase configuration
 const firebaseConfig = {
-  apiKey: "AIzaSyCeYGZ0ZCQ5fIbZI8XTpO3-nugZODRU3Kw",
+  apiKey: "use your own api key",
   authDomain: "oy-topia.firebaseapp.com",
   projectId: "oy-topia",
   storageBucket: "oy-topia.firebasestorage.app",
